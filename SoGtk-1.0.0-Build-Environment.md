@@ -18,7 +18,7 @@ SoGtk has the following dependencies:
 sudo apt-get install libmotif-dev libxmu-dev libxpm-dev cmake
 ~~~~~
 
-## Download the Source
+# Download the Source
 
 The Coin 3D SoGtk source code resides on Github (https://github.com/magic-lantern-studio/sogtk). It is in a Git repository and the following command can be used to retrieve the source:
 
@@ -28,4 +28,31 @@ git clone --recurse-submodules  https://github.com/magic-lantern-studio/sogtk so
 
 This will create the _sogtk_ directory and set the branch to _magiclantern_, bringing in the sogui modifications made for the Magic Lantern project.
 
-Note that the master branch contains the source from the original Coin3D SoXt v1.4.0 repository on Github. The master branch will not be modified unless it is necessary to be maintained (i.e. bug fixes) outside the scope of Magic Lantern.
+Note that the master branch contains the source from the original Coin3D SoGtk v1.0.0 repository on Github. The master branch will not be modified unless it is necessary to be maintained (i.e. bug fixes) outside the scope of Magic Lantern.
+
+# SoXT Build Instructions
+
+These instructions focus on building the SoGtk GUI library using CMake. The instructions are geared towards an Ubuntu 22.04 LTS host development platform.
+
+## Run CMake
+
+Use cmake to generate a build environment with UNIX Makefiles.
+
+~~~~~
+cmake -Hsoxt -Bsogtk_build -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr/local -DCMAKE_PREFIX_PATH="/usr/local" -DSOXT_BUILD_DOCUMENTATION=OFF
+~~~~~
+
+This will create a sogtk_build directory containing the build Makefile hierarchy.
+
+>[!Note]
+>
+>To create a Debug version of SoGtk, use "-DCMAKE_BUILD_TYPE=Debug".
+
+## Build SoGtk
+
+Build the SoGtk library, libSoGtk.so:
+
+~~~~~
+cd sogtk_build
+make
+~~~~~
