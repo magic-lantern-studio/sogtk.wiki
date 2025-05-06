@@ -56,3 +56,13 @@ Build the SoGtk library, libSoGtk.so:
 cd sogtk_build
 make
 ~~~~~
+
+## Install SoGtk
+
+To install the library, header files and documentation, do the following:
+
+~~~~~
+make install
+~~~~~
+
+The library will be installed in /usr/local/lib/libSoGtk.so. The header files will be installed in the /usr/local/include directory. HTML pages are populated in the /usr/local/share/doc/sogtk/html directory. The manual pages are installed into /usr/local/man.
