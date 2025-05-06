@@ -15,7 +15,7 @@ This page describes how to build version 1.0.0 the SoGtk GUI for Coin 3D. These 
 SoGtk has the following dependencies:
 
 ~~~~~
-sudo apt-get install libmotif-dev libxmu-dev libxpm-dev cmake
+sudo apt-get install libgtk-4-dev cmake
 ~~~~~
 
 # Download the Source
