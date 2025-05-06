@@ -5,7 +5,7 @@ This page describes how to build version 1.0.0 the SoGtk GUI for Coin 3D. These 
 * [Dependencies](https://github.com/magic-lantern-studio/sogtk/wiki/SoGtk-1.0.0-Build-Environment#dependencies)
 * [Download the Source](https://github.com/magic-lantern-studio/sogtk/wiki/SoGtk-1.0.0-Build-Environment#download-the-source)
 * [Use the Magic Lantern Branch](https://github.com/magic-lantern-studio/soxt/wiki/SoGtk-1.0.0-Build-Environment#use-the-magic-lantern-branch)
-* [SoGtk Build Instructions](https://github.com/magic-lantern-studio/soxt/wiki/SoGtk-1.0.0-Build-Environment#sogtk-build-instructions)
+* [SoGtk Build Instructions](https://github.com/magic-lantern-studio/sogtk/wiki/SoGtk-1.0.0-Build-Environment#sogtk-build-instructions)
   * [Run CMake](https://github.com/magic-lantern-studio/sogtk/wiki/SoGtk-1.0.0-Build-Environment#run-cmake)
   * [Build SoGtk](https://github.com/magic-lantern-studio/sogtk/wiki/SoGtk-1.0.0-Build-Environment#build-sogtk)
   * [Install SoGtk](https://github.com/magic-lantern-studio/sogtk/wiki/SoGtk-1.0.0-Build-Environment#install-sogtk)
@@ -65,4 +65,4 @@ To install the library, header files and documentation, do the following:
 make install
 ~~~~~
 
-The library will be installed in /usr/local/lib/libSoGtk.so. The header files will be installed in the /usr/local/include directory. HTML pages are populated in the /usr/local/share/doc/sogtk/html directory. The manual pages are installed into /usr/local/man.
+The library will be installed in _/usr/local/lib/libSoGtk.so_. The header files will be installed in the _/usr/local/include_ directory. HTML pages are populated in the _/usr/local/share/doc/sogtk/html_ directory. The manual pages are installed into _/usr/local/man_.
