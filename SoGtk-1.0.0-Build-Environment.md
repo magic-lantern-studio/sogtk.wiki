@@ -39,7 +39,7 @@ These instructions focus on building the SoGtk GUI library using CMake. The inst
 Use cmake to generate a build environment with UNIX Makefiles.
 
 ~~~~~
-cmake -Hsoxt -Bsogtk_build -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr/local -DCMAKE_PREFIX_PATH="/usr/local" -DSOXT_BUILD_DOCUMENTATION=OFF
+cmake -Hsogtk -Bsogtk_build -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr/local -DCMAKE_PREFIX_PATH="/usr/local" -DSOGTK_BUILD_DOCUMENTATION=OFF
 ~~~~~
 
 This will create a sogtk_build directory containing the build Makefile hierarchy.
