@@ -30,7 +30,7 @@ This will create the _sogtk_ directory and set the branch to _magiclantern_, bri
 
 Note that the master branch contains the source from the original Coin3D SoGtk v1.0.0 repository on Github. The master branch will not be modified unless it is necessary to be maintained (i.e. bug fixes) outside the scope of Magic Lantern.
 
-# SoXT Build Instructions
+# SoGtk Build Instructions
 
 These instructions focus on building the SoGtk GUI library using CMake. The instructions are geared towards an Ubuntu 22.04 LTS host development platform.
 
