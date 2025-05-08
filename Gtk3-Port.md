@@ -1,4 +1,4 @@
-This page provides information the SoGtk port to Gtk 3.0.
+This page provides information on the SoGtk port to Gtk 3.0.
 
 # Documentation
 
