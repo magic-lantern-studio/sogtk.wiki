@@ -39,7 +39,7 @@ This shows that version 3.24.33 has been installed.
 The Coin 3D SoGtk source code resides on Github (https://github.com/magic-lantern-studio/sogtk). It is in a Git repository and the following command can be used to retrieve the source:
 
 ~~~~~
-git clone --recurse-submodules  https://github.com/magic-lantern-studio/sogtk sogtk
+git clone --recurse-submodules --branch gtk3 https://github.com/magic-lantern-studio/sogtk sogtk
 ~~~~~
 
 This will create the _sogtk_ directory and set the branch to _gtk3_, bringing in the sogui modifications made for the Magic Lantern project.
