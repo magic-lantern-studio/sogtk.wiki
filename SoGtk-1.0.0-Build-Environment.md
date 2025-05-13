@@ -26,7 +26,9 @@ Desired=Unknown/Install/Remove/Purge/Hold
 |/ Err?=(none)/Reinst-required (Status,Err: uppercase=bad)
 ||/ Name             Version            Architecture Description
 +++-================-==================-============-====================================
-ii  libgtk-3-0:amd64 **3.24.33**-1ubuntu2.2 amd64        GTK graphical user interface library
+ii  libgtk-3-0:amd64 3.24.33-1ubuntu2.2 amd64        GTK graphical user interface library
+
+This shows that version 3.24.33 has been installed.
 ~~~~~
 
 # Download the Source
