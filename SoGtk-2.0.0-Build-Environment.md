@@ -1,7 +1,7 @@
 This page describes how to build version 2.0.0 the SoGtk GUI for Coin 3D. These instructions use the new CMake build environment (autoconf method has been deprecated). Original instructions may be found on the [BuildWithCMake](https://github.com/coin3d/coin/wiki/BuildWithCMake) wiki page in the coin project.
 
 >[!Note]
-> Bumping SoGtk version to 2.0.0 since this is a port to GTK3.
+> Bumping SoGtk version to 2.0.0 since this is a port to GTK3 (version 1.0.0 was for GTK2).
 
 ## Table of Contents
 
