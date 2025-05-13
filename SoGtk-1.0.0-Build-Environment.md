@@ -18,16 +18,16 @@ SoGtk has the following dependencies:
 sudo apt-get install libgtk-3-dev cmake
 ~~~~~
 
->[!Note]
-> Use the following to determine the version of GTK that is installed:
-> $ dpkg -l libgtk-3-0
-> Desired=Unknown/Install/Remove/Purge/Hold
-> | Status=Not/Inst/Conf-files/Unpacked/halF-conf/Half-inst/trig-aWait/Trig-pend
-> |/ Err?=(none)/Reinst-required (Status,Err: uppercase=bad)
-> ||/ Name             Version            Architecture Description
-> +++-================-==================-============-====================================
-> ii  libgtk-3-0:amd64 **3.24.33**-1ubuntu2.2 amd64        GTK graphical user interface library
-
+Use the following to determine the version of GTK that is installed:
+~~~~~
+$ dpkg -l libgtk-3-0
+Desired=Unknown/Install/Remove/Purge/Hold
+| Status=Not/Inst/Conf-files/Unpacked/halF-conf/Half-inst/trig-aWait/Trig-pend
+|/ Err?=(none)/Reinst-required (Status,Err: uppercase=bad)
+||/ Name             Version            Architecture Description
++++-================-==================-============-====================================
+ii  libgtk-3-0:amd64 **3.24.33**-1ubuntu2.2 amd64        GTK graphical user interface library
+~~~~~
 
 # Download the Source
 
