@@ -15,7 +15,17 @@ This page describes how to build version 2.0.0 the SoGtk GUI for Coin 3D. These 
 
 # Dependencies
 
-SoGtk has the following dependencies:
+## GTK2 Dependencies
+
+SoGtk for GTK2 has the following dependencies:
+
+~~~~~
+sudo apt-get install gtk2.0
+~~~~~
+
+## GTK3 Dependencies
+
+SoGtk for GTK3 has the following dependencies:
 
 ~~~~~
 sudo apt-get install libgtk-3-dev cmake
