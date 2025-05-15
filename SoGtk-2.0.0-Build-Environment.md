@@ -1,4 +1,4 @@
-This page describes how to build version 2.0.0 the SoGtk GUI for Coin 3D. These instructions use the new CMake build environment (autoconf method has been deprecated). Original instructions may be found on the [BuildWithCMake](https://github.com/coin3d/coin/wiki/BuildWithCMake) wiki page in the coin project.
+This page describes how to build version the SoGtk GUI for Coin 3D. These instructions use the new CMake build environment (autoconf method has been deprecated). Original instructions may be found on the [BuildWithCMake](https://github.com/coin3d/coin/wiki/BuildWithCMake) wiki page in the coin project.
 
 >[!Note]
 > Bumping SoGtk version to 2.0.0 since this is a port to GTK3 (version 1.0.0 was for GTK2).
@@ -15,15 +15,15 @@ This page describes how to build version 2.0.0 the SoGtk GUI for Coin 3D. These 
 
 # Dependencies
 
-## GTK2 Dependencies
+## GTK2 Dependencies (SoGtk v1.0.0)
 
 SoGtk for GTK2 has the following dependencies:
 
 ~~~~~
-sudo apt-get install gtk2.0 libgtkglext libgtkglext-dev cmake
+sudo apt-get install gtk2.0 libgtkglext1 libgtkglext1-dev cmake
 ~~~~~
 
-## GTK3 Dependencies
+## GTK3 Dependencies (SoGtk v2.0.0)
 
 SoGtk for GTK3 has the following dependencies:
 
@@ -46,7 +46,21 @@ This shows that version 3.24.33 has been installed.
 
 # Download the Source
 
-The Coin 3D SoGtk source code resides on Github (https://github.com/magic-lantern-studio/sogtk). It is in a Git repository and the following command can be used to retrieve the source:
+The Coin 3D SoGtk source code resides on Github (https://github.com/magic-lantern-studio/sogtk). It is in a Git repository and the following commands can be used to retrieve the source.
+
+## GTK2 Source
+
+The source for GTK2 compatibility is found in the **master** branch.
+
+~~~~~
+git clone --recurse-submodules https://github.com/magic-lantern-studio/sogtk sogtk
+~~~~~
+
+This will create the _sogtk_ directory and set the branch to _master_, bringing in the sogui modifications made for the Magic Lantern project.
+
+## GTK3 Source
+
+The source for the GTK3 compatibility is found in the **gtk3** branch.
 
 ~~~~~
 git clone --recurse-submodules --branch gtk3 https://github.com/magic-lantern-studio/sogtk sogtk
