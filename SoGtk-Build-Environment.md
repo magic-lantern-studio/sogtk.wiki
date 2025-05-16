@@ -15,7 +15,7 @@ This page describes how to build version the SoGtk GUI for Coin 3D. These instru
 
 # Dependencies
 
-## GTK2 Dependencies (SoGtk v1.0.0)
+## GTK2 Dependencies (SoGtk v0.1.0)
 
 SoGtk for GTK2 has the following dependencies:
 
