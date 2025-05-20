@@ -18,4 +18,4 @@ SoGtk is built using CMake tools. It is maintained and tested on the Ubuntu 22.0
 
 For information on how to build SoGtk:
 
-[SoGtk Build Environment](https://github.com/magic-lantern-studio/sogtk/wiki/SoGtl-Build-Environment)
+[SoGtk Build Environment](https://github.com/magic-lantern-studio/sogtk/wiki/SoGtk-Build-Environment)
