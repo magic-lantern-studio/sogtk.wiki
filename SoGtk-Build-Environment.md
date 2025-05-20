@@ -82,15 +82,19 @@ Use cmake to generate a build environment with UNIX Makefiles.
 cmake -Hsogtk -Bsogtk_build -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr/local -DCMAKE_PREFIX_PATH="/usr/local" -DSOGTK_BUILD_DOCUMENTATION=OFF
 ~~~~~
 
-This will create a sogtk_build directory containing the build Makefile hierarchy.
+This will create a _sogtk_build_ directory containing the build Makefile hierarchy.
 
 >[!Note]
 >
 >To create a Debug version of SoGtk, use "-DCMAKE_BUILD_TYPE=Debug".
 
+>[!Note]
+>
+>To build the documentation for SoGtk, use "-DSOGTK_BUILD_DOCUMENTATION=ON"
+
 ## Build SoGtk
 
-Build the SoGtk library, libSoGtk.so:
+Build the SoGtk library, **libSoGtk.so**:
 
 ~~~~~
 cd sogtk_build
