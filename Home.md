@@ -16,6 +16,6 @@ This library is dependent on the [Coin](https://github.com/magic-lantern-studio/
 
 SoGtk is built using CMake tools. It is maintained and tested on the Ubuntu 22.04 LTS 64-bit platform, although it should build for other Linux distributions.
 
-For information on how to build SoXt:
+For information on how to build SoGtk:
 
 [SoGtk 1.0.0 Build Environment](https://github.com/magic-lantern-studio/sogtk/wiki/SoGtl-1.0.0-Build-Environment)
