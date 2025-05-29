@@ -11,8 +11,10 @@ This page describes how to build version the SoGtk GUI for Coin 3D. These instru
 
 * [Dependencies](https://github.com/magic-lantern-studio/sogtk/wiki/SoGtk-Build-Environment#dependencies)
   * [GTK2 Dependencies (SoGtk v0.1.0)](https://github.com/magic-lantern-studio/sogtk/wiki/SoGtk-Build-Environment#gtk2-dependencies-sogtk-v010)
-  * [GTK3 Dependencies (SoGtk v2.0.0)]()
+  * [GTK3 Dependencies (SoGtk v3.0.0)](https://github.com/magic-lantern-studio/sogtk/wiki/SoGtk-Build-Environment#gtk3-dependencies-sogtk-v300)
 * [Download the Source](https://github.com/magic-lantern-studio/sogtk/wiki/SoGtk-Build-Environment#download-the-source)
+  * [GTK2 Source](https://github.com/magic-lantern-studio/sogtk/wiki/SoGtk-Build-Environment#gtk2-source)
+  * [GTK3 Source](https://github.com/magic-lantern-studio/sogtk/wiki/SoGtk-Build-Environment#gtk3-source)
 * [Use the Magic Lantern Branch](https://github.com/magic-lantern-studio/soxt/wiki/SoGtk-Build-Environment#use-the-magic-lantern-branch)
 * [SoGtk Build Instructions](https://github.com/magic-lantern-studio/sogtk/wiki/SoGtk-Build-Environment#sogtk-build-instructions)
   * [Run CMake](https://github.com/magic-lantern-studio/sogtk/wiki/SoGtk-Build-Environment#run-cmake)
